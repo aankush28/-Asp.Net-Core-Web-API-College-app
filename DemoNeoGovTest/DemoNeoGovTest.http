@@ -1,0 +1,6 @@
+@DemoNeoGovTest_HostAddress = http://localhost:5129
+
+GET {{DemoNeoGovTest_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

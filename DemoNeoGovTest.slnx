@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DemoNeoGovTest/DemoNeoGovTest.csproj" />
+  <Project Path="ProductManagementWebAPI/ProductManagementWebAPI.csproj" Id="b40f224e-1889-4eb5-9cea-e45f17f92cc5" />
+</Solution>
